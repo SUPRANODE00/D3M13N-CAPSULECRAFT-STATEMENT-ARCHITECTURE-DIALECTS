@@ -1,0 +1,17 @@
+name: Phrase mapping contribution
+description: Propose a sanitized statement phrase to architectural dialect mapping
+title: "[mapping] "
+labels: [mapping]
+body:
+  - type: textarea
+    id: phrase
+    attributes: {label: Sanitized phrase, description: "No personal data, named allegations, intimate details, or health claims."}
+    validations: {required: true}
+  - type: dropdown
+    id: concept
+    attributes: {label: Concept, options: [consent, compartment_injunction, union_of_opposites, zenith_axis, checks_balances, third_world, advocacy, telemetry, new]}
+    validations: {required: true}
+  - type: textarea
+    id: dialect
+    attributes: {label: Proposed dialect / code strip}
+    validations: {required: true}

@@ -1,0 +1,9 @@
+name: Advocacy code strip
+description: Propose a source-code strip for advocacy routing
+title: "[strip] "
+labels: [advocacy]
+body:
+  - type: textarea
+    id: strip
+    attributes: {label: Code strip, description: "Sanitized, simulated, approval-required. No personal data."}
+    validations: {required: true}
