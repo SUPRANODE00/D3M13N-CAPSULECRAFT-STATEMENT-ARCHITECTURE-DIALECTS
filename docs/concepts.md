@@ -5,3 +5,8 @@
 - Zenith-axis: +Z reference, 1.778 m.
 - Checks & balances: judicial/legislative/executive separation prevents single-branch control.
 - Third-world: digital (left) + physical (right), union through bridge/origin, symbolic.
+- Cell site simulator (v0.2.0): simulated modules monitoring the owner's own handheld inventory only; consent-gated, tracks no one else, reads no real device/network/location/Bluetooth, no real cell tracking/CSLI.
+- Inventory injunction resurface translator: local-only translation/resurfacing of inventory phrases into architectural dialect strips.
+- Backplane activity: deterministic simulated lane ticks; no network capture.
+- Controller origin illuminism: symbolic illumination/discovery of the controller origin inside the local simulation; no authority claimed over any device, person, or system.
+- Contra compartment link: https://supranode00.github.io/D3M13N-CAPSULECRAFT-CONTRA-SPIRAL-UNION/compartment.html

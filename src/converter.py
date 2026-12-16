@@ -12,6 +12,10 @@ CONCEPTS={
  "third_world":{"keys":["third-world","third world","digital world","physical world","offspring","origin"],"dialect":"ThirdWorld(digital=LEFT, physical=RIGHT, union=BRIDGE)","strip":"third_world = ThirdWorld(digital=LEFT, physical=RIGHT, union=BRIDGE)"},
  "advocacy":{"keys":["advocate","advocacy","retribution","jurisdiction","investigation","routing"],"dialect":"AdvocacyRoute(jurisdiction=EXPLICIT, approval_required=True)","strip":"route = AdvocacyRoute(approval_required=True)  # send nothing without approval"},
  "telemetry":{"keys":["telemetry","node","endpoint","signal","frequency","radar","sonar"],"dialect":"TelemetryNode(consent_required=True, simulated=True)","strip":"node = TelemetryNode(consent_required=True, simulated=True)"},
+ "cell_site_simulator":{"keys":["cell-site","cell site","simulator module","handheld","own device","device inventory"],"dialect":"CellSiteSimulator(scope=OWN_DEVICE_ONLY, consent_required=True, simulated=True, external_actions_enabled=False)","strip":"sim = CellSiteSimulator(scope=OWN_DEVICE_ONLY, consent_required=True)  # own handheld only, tracks no one else"},
+ "inventory_injunction_translator":{"keys":["inventory injunction","resurface","translator","translators"],"dialect":"InventoryInjunctionTranslator(resurface=LOCAL_ONLY, consent_required=True)","strip":"resurfaced = translator.resurface(inventory, scope=OWN_DEVICE_ONLY)"},
+ "backplane_activity":{"keys":["backplane","back plane"],"dialect":"BackplaneActivityMonitor(mode=SIMULATED, network_capture=False)","strip":"backplane.tick()  # simulated lane activity, no network capture"},
+ "controller_origin_illuminism":{"keys":["controller origin","origin illuminism","illuminism"],"dialect":"ControllerOriginIlluminism(discovery=LOCAL_SIMULATION, authority_claimed=False)","strip":"origin = illuminism.discover(scope=OWN_DEVICE_ONLY)  # symbolic illumination, no authority claimed"},
 }
 def convert(phrase):
     low=phrase.lower(); matched=[]
