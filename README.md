@@ -26,3 +26,7 @@ Sanitized only: no personal data, named allegations, intimate details, phone/ID 
 
 ## Sponsor
 Sponsor recognition only with written confirmation. Sponsor contact / amount / payment link: intentionally blank until supplied by Erik.
+
+## Announcement — Advocates & Game Developers
+
+Advocates and game developers: contact Erik Ivan Rivera, DBA D3M13N 𖤐 CAPSULECRAFT, via **GitHub Issues** — https://github.com/SUPRANODE00/D3M13N-CAPSULECRAFT-STATEMENT-ARCHITECTURE-DIALECTS/issues (no email/phone published). Collaborate on DRIE v1.0 bot-head dual-rotational engine, CELL site simulator modules (own-device, consent-gated, simulated), D3MON REVOLUTIONS POV game, and statement-architecture dialects for advocacy. Full text + sanitized threat model (Erik's report, UNVERIFIED, simulated, no named allegations): [ANNOUNCEMENT.md](ANNOUNCEMENT.md).

@@ -26,3 +26,8 @@ def test_simulator_own_device_only():
     assert r['external_actions_enabled'] is False and r['human_approval_required'] is True
     assert r['controller_origin']['authority_claimed'] is False
     assert all(t['network_capture'] is False for t in r['backplane'])
+def test_threat_model_concepts():
+    r=convert('decentralized imprint that is not mine code-of-law take-over alignment civilian-pillar side-attached endpoint mobilization reactive parameters inventory source detached stable-time receptive model oscillator time-gap chopping skipping sentences zenith-axis is diagonal exchange-server-bot loop-automated recognition server')
+    got={c['concept'] for c in r['concepts']}
+    assert {'decentralized_imprint','code_of_law_takeover','civilian_pillar_endpoint','mobilization_reactive','stable_time_detachment','receptive_oscillator_gap','diagonal_zenith_exchange'} <= got
+    assert r['external_actions_enabled'] is False
